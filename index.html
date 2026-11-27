@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Kancha Champion</title>
+    <meta
+      name="description"
+      content="Privacy Policy and Data Deletion Guide for Kancha Champion (Web, Android, and iOS)."
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0c0a09;
+        --card: #1c1917;
+        --border: rgba(251, 191, 36, 0.25);
+        --text: #f5f5f4;
+        --muted: #a8a29e;
+        --accent: #fbbf24;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+        padding: 24px 16px 48px;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 28px 24px;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 1.75rem;
+        color: var(--accent);
+      }
+      .updated {
+        color: var(--muted);
+        font-size: 0.875rem;
+        margin-bottom: 24px;
+      }
+      h2 {
+        margin: 26px 0 10px;
+        font-size: 1.125rem;
+        color: #fde68a;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        padding-bottom: 6px;
+      }
+      p,
+      li {
+        color: #e7e5e4;
+        font-size: 0.95rem;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      a {
+        color: var(--accent);
+      }
+      .box {
+        background: rgba(12, 10, 9, 0.65);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+        padding: 14px 16px;
+        margin-top: 12px;
+      }
+      .back-link {
+        display: inline-block;
+        margin-top: 24px;
+        padding: 10px 16px;
+        border-radius: 10px;
+        background: var(--accent);
+        color: #1c1917;
+        font-weight: 700;
+        text-decoration: none;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy — Kancha Champion</h1>
+      <div class="updated">Last updated: November 27, 2026</div>
+
+      <p>
+        Kancha Champion ("we", "our", or "the Game") respects your privacy. This policy explains what
+        information is collected when you play on Web, Android, or iOS, how it is used, and how you can
+        permanently delete your account and data at any time.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <ul>
+        <li>
+          <strong>Account &amp; Profile Identifiers:</strong> When you play as a Guest (anonymous session) or
+          sign in via Google, Apple, or Email/Password using Firebase Authentication, we process a unique user
+          ID (UID), your chosen player nickname, avatar selection or profile photo URL (if provided by your
+          sign-in provider), and your email address (only when you link or sign in with Email, Google, or
+          Apple).
+        </li>
+        <li>
+          <strong>Gameplay, Progression &amp; Weekly League Data:</strong> We store your in-game Kancha Pouch
+          balance, career marbles earned, unlocked arenas and marble skins, XP progress, daily streak state,
+          language/currency preferences, and transaction/entitlement records in Google Cloud Firestore and
+          local device storage. When you finish online matches, your public display name, avatar, league tier,
+          and weekly online Kanchas earned appear on your weekly Gulli League cohort and Global Top 50
+          leaderboards.
+        </li>
+        <li>
+          <strong>Online Multiplayer, Quick Chat &amp; Optional Voice Talk:</strong> When you join Quick Match
+          or an Online Arena room, your UID, nickname, avatar, match turn/shot state, and preset quick-chat
+          reactions are synced with players in that room. If you explicitly choose to join Voice Talk inside
+          a private Online Arena room, your device requests microphone permission to stream real-time audio
+          peer-to-peer via WebRTC; voice audio is ephemeral and is never recorded or stored on our servers.
+        </li>
+        <li>
+          <strong>Issue Reports &amp; Diagnostics (User-Initiated):</strong> If you submit a bug report via
+          <em>Profile → Settings → Report an Issue</em>, we collect the category and description you enter,
+          any screenshot image you optionally choose to attach, and technical diagnostics (app version,
+          device OS/platform, viewport size, active game mode/match state, and recent error breadcrumbs)
+          stored in Cloud Firestore to diagnose and fix bugs.
+        </li>
+        <li>
+          <strong>Advertising, Purchases &amp; Analytics (Mobile &amp; Web Builds):</strong> Mobile app builds
+          use Google AdMob for optional rewarded video ads and Google Play Billing / Apple StoreKit (via
+          RevenueCat) for in-app purchases and purchase restoration. AdMob may collect device advertising
+          identifiers (<code>AD_ID</code>) and ad diagnostics subject to Google's privacy policy and OS consent prompts.
+          Where enabled, Google Analytics records aggregate gameplay events (such as game modes played and
+          feature usage). Local notifications may also be scheduled on-device if you enable daily streak
+          reminders. We do not sell your personal information.
+        </li>
+      </ul>
+
+      <h2>2. How We Use Information</h2>
+      <ul>
+        <li>To save and synchronize your Kancha Pouch, unlocks, and weekly league standings across sessions.</li>
+        <li>To match players, synchronize turns, and deliver optional voice/quick-chat in online rooms.</li>
+        <li>To verify in-app purchases, serve rewarded ads, prevent abuse, and troubleshoot reported issues.</li>
+      </ul>
+
+      <h2>3. Data Retention &amp; Account Deletion</h2>
+      <div class="box">
+        <p style="margin-top: 0">
+          <strong>Delete Your Account Directly Inside the App:</strong>
+        </p>
+        <ol style="margin-bottom: 0; padding-left: 20px">
+          <li>Open <strong>Kancha Champion</strong> and tap your <strong>Profile / Account</strong> icon.</li>
+          <li>Scroll to the <strong>Privacy &amp; Data</strong> section at the bottom.</li>
+          <li>Tap <strong>Delete Account &amp; Cloud Data</strong> and confirm.</li>
+        </ol>
+      </div>
+      <p>
+        Deleting your account permanently removes your Firebase Authentication account, your Cloud Firestore
+        player profile, your private email record, your in-app transaction history, your current-week
+        leaderboard entries, and your local cached session data. Note that for security, Firebase may require
+        you to sign in again briefly if your current session is older than a few minutes before completing
+        deletion.
+      </p>
+      <p>
+        If you cannot access the app or would like us to manually delete your account data or a submitted
+        issue report ticket, email us at
+        <a href="mailto:prateeksenapati@gmail.com">prateeksenapati@gmail.com</a> from your registered email
+        address (and include your Ticket ID if requesting deletion of a bug report).
+      </p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>
+        Kancha Champion uses virtual in-game marbles ("Kanchas") with no real-money wagering or cash
+        payouts. We do not knowingly collect personal contact details from children under the minimum
+        consent age required in their region without parental consent.
+      </p>
+
+      <h2>5. Contact Us</h2>
+      <p>
+        Questions about this Privacy Policy or your data? Contact the developer at
+        <a href="mailto:prateeksenapati@gmail.com">prateeksenapati@gmail.com</a>.
+      </p>
+
+      <a class="back-link" href="/">Back to Kancha Champion</a>
+    </main>
+  </body>
+</html>
